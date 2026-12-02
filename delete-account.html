@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Account &amp; Data — うまみ (Umami Japanese)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1.25rem 3rem; line-height: 1.7; color: #1e293b; background: #f8fafc; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; }
+    nav a { color: #4f46e5; text-decoration: none; font-weight: 600; }
+    nav a[aria-current="page"] { color: #0f172a; text-decoration: underline; }
+    h1 { font-size: 1.6rem; color: #0f172a; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.6rem; color: #0f172a; }
+    .meta { color: #64748b; font-size: 0.9rem; margin-top: 0; }
+    .en { color: #475569; font-size: 0.95rem; margin-top: 0.35rem; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+    .warn { background: #fef2f2; border: 1px solid #fecaca; border-radius: 12px; padding: 1rem 1.25rem; margin: 1.25rem 0; color: #7f1d1d; }
+    ol, ul { padding-left: 1.25rem; }
+    a { color: #4f46e5; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Legal navigation">
+    <a href="privacy-policy.html">Privacy Policy</a>
+    <a href="terms-of-service.html">Terms of Service</a>
+    <a href="delete-account.html" aria-current="page">Delete Account</a>
+  </nav>
+
+  <h1>การลบบัญชีและข้อมูลทั้งหมด (Account &amp; Data Deletion) — うまみ (Umami Japanese)</h1>
+  <p class="meta">อัปเดตล่าสุด / Last updated: 2026-12-02</p>
+
+  <div class="card">
+    <p>
+      ผู้ใช้งานแอปพลิเคชัน <strong>うまみ (Umami Japanese)</strong> ที่เข้าสู่ระบบด้วย Google Sign-In
+      สามารถขอลบบัญชีผู้ใช้และข้อมูลทั้งหมดที่จัดเก็บบนคลาวด์ได้ด้วยตนเองทันทีภายในแอป หรือส่งคำขอลบข้อมูลผ่านช่องทางด้านล่าง
+    </p>
+    <p class="en">
+      Users of <strong>Umami Japanese (うまみ)</strong> who signed in with Google can permanently delete their account and associated cloud data directly in the app or submit a deletion request below.
+    </p>
+  </div>
+
+  <h2>1. วิธีลบบัญชีด้วยตนเองภายในแอป (แนะนำ / Instant In-App Deletion)</h2>
+  <ol>
+    <li>เปิดแอป <strong>うまみ (Umami Japanese)</strong></li>
+    <li>ไปที่เมนู <strong>ตั้งค่า (Settings)</strong></li>
+    <li>เลือกปุ่ม <strong>&quot;ลบบัญชีและข้อมูลทั้งหมด&quot;</strong></li>
+    <li>ยืนยันการลบบัญชี (ระบบอาจขอให้ยืนยันตัวตน Google Sign-In อีกครั้งเพื่อความปลอดภัย)</li>
+  </ol>
+  <p class="en">
+    <strong>In-App Steps:</strong> Open <strong>うまみ (Umami Japanese)</strong> &rarr; go to <strong>Settings (ตั้งค่า)</strong> &rarr; tap <strong>&quot;ลบบัญชีและข้อมูลทั้งหมด&quot;</strong> &rarr; confirm deletion (re-authentication with Google may be required for security).
+  </p>
+
+  <h2>2. วิธีส่งคำขอลบบัญชีหากลบแอปไปแล้ว (Web Request without App)</h2>
+  <p>
+    หากคุณถอนการติดตั้งแอปไปแล้วและต้องการให้ผู้พัฒนาลบบัญชีหรือข้อมูลของคุณออกจาก Firebase:
+  </p>
+  <ol>
+    <li>เปิด Issue หรือส่งคำขอผ่าน GitHub Repository: <a href="https://github.com/MosStep/umami-japanese/issues" rel="noopener noreferrer">https://github.com/MosStep/umami-japanese/issues</a> (ระบุหัวข้อ <em>Account Deletion Request</em> และอีเมลบัญชี Google ที่ใช้เข้าสู่ระบบ — ห้ามส่งรหัสผ่าน)</li>
+    <li>หรือดาวน์โหลดแอปกลับมาอีกครั้ง เข้าสู่ระบบด้วยบัญชี Google เดิม แล้วกด <strong>ตั้งค่า &gt; &quot;ลบบัญชีและข้อมูลทั้งหมด&quot;</strong> เพื่อลบข้อมูลได้ทันที</li>
+  </ol>
+  <p class="en">
+    If you have already uninstalled the app, you may either open an issue titled <em>Account Deletion Request</em> (including the Google account email used, never a password) at
+    <a href="https://github.com/MosStep/umami-japanese/issues" rel="noopener noreferrer">GitHub Issues</a> (requests are processed within 7 days),
+    or reinstall the app, sign in with the same Google account, and tap <strong>Settings &gt; &quot;ลบบัญชีและข้อมูลทั้งหมด&quot;</strong> for immediate deletion.
+  </p>
+
+  <h2>3. ข้อมูลที่จะถูกลบและข้อมูลที่อาจคงเหลือ (What Data Is Deleted)</h2>
+  <ul>
+    <li><strong>ข้อมูลบัญชี Firebase Authentication:</strong> ชื่อ อีเมล และ UID ของคุณจะถูกลบถาวร</li>
+    <li><strong>ข้อมูล Cloud Firestore ของผู้ใช้:</strong> รายการโปรด (Favorites) สรุปผลการเรียน และข้อมูลที่ผูกกับ UID ของคุณจะถูกลบออกจากฐานข้อมูล</li>
+    <li><strong>ข้อมูลในเครื่อง (Local Storage):</strong> สามารถล้างได้จากการกดปุ่มล้างข้อมูลในแอป หรือถอนการติดตั้งแอป / ล้างพื้นที่เก็บข้อมูลแอปใน Android</li>
+    <li><strong>สถิติแบบไม่ระบุตัวตน (Aggregated / Anonymous Analytics):</strong> ข้อมูลสถิติรวมของ Firebase Analytics ที่ไม่ระบุตัวตนบุคคลไม่สามารถเชื่อมโยงกลับมาหาคุณได้หลังลบบัญชี</li>
+  </ul>
+  <p class="en">
+    <strong>Deleted data:</strong> Firebase Authentication profile (name, email, UID) and user-linked Cloud Firestore records (favorites, study summary, and user-linked feedback). Local device data is removed by clearing app data or uninstalling the app. Non-personally identifiable aggregated analytics metrics cannot be linked back to your identity after deletion.
+  </p>
+
+  <div class="warn">
+    <strong>หมายเหตุ / Notice:</strong> การลบบัญชีเป็นการดำเนินการถาวรและไม่สามารถกู้คืนข้อมูลที่ซิงค์บนคลาวด์ได้ โปรดส่งออกไฟล์สำรองข้อมูลในเครื่องก่อนดำเนินการหากต้องการเก็บความคืบหน้าไว้<br />
+    <span style="font-size:0.92rem;">Account deletion is permanent and cannot be undone. Export a local backup before deleting if you wish to keep your study progress.</span>
+  </div>
+</body>
+</html>

@@ -5,34 +5,132 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — うまみ (Umami Japanese)</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.7; color: #1e293b; background: #f8fafc; }
-    h1 { font-size: 1.6rem; color: #0f172a; }
-    h2 { font-size: 1.1rem; margin-top: 1.5rem; color: #0f172a; }
-    .meta { color: #64748b; font-size: 0.9rem; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1.25rem 3rem; line-height: 1.7; color: #1e293b; background: #f8fafc; }
+    nav { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; }
+    nav a { color: #4f46e5; text-decoration: none; font-weight: 600; }
+    nav a[aria-current="page"] { color: #0f172a; text-decoration: underline; }
+    h1 { font-size: 1.6rem; color: #0f172a; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.6rem; color: #0f172a; }
+    .meta { color: #64748b; font-size: 0.9rem; margin-top: 0; }
+    .en { color: #475569; font-size: 0.95rem; margin-top: 0.35rem; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+    a { color: #4f46e5; }
+    ul { padding-left: 1.25rem; }
   </style>
 </head>
 <body>
+  <nav aria-label="Legal navigation">
+    <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+    <a href="terms-of-service.html">Terms of Service</a>
+    <a href="delete-account.html">Delete Account</a>
+  </nav>
+
   <h1>นโยบายความเป็นส่วนตัว (Privacy Policy) — うまみ (Umami Japanese)</h1>
-  <p class="meta">อัปเดตล่าสุด: 2026-12-01</p>
+  <p class="meta">อัปเดตล่าสุด / Last updated: 2026-12-02</p>
 
-  <p>แอปพลิเคชัน <strong>うまみ (Umami Japanese)</strong> ไม่มีระบบบัญชีผู้ใช้ ไม่มีการเก็บข้อมูลส่วนบุคคลบนเซิร์ฟเวอร์ของผู้พัฒนา และไม่มีโฆษณา</p>
+  <div class="card">
+    <p>
+      แอปพลิเคชัน <strong>うまみ (Umami Japanese)</strong> ให้ความสำคัญกับความเป็นส่วนตัวของผู้ใช้งาน ไม่มีโฆษณา และไม่มีการขายข้อมูลส่วนบุคคลแก่บุคคลที่สาม
+    </p>
+    <p class="en">
+      <strong>Umami Japanese (うまみ)</strong> respects your privacy. The app contains no advertisements and does not sell personal data to third parties.
+    </p>
+  </div>
 
-  <h2>1. ข้อมูลที่จัดเก็บในเครื่อง (Local Storage)</h2>
-  <p>ความคืบหน้าการเรียน คลังคำศัพท์ การทบทวน SRS ประวัติการชม และการตั้งค่าทั้งหมดถูกจัดเก็บไว้ในเครื่องของผู้ใช้เท่านั้น ผู้ใช้สามารถสำรองข้อมูลเป็นไฟล์หรือลบข้อมูลได้ตลอดเวลา</p>
+  <h2>1. การเข้าสู่ระบบด้วย Google (Google Sign-In) และโหมดผู้เยี่ยมชม (Guest Mode)</h2>
+  <p>
+    คุณสามารถเลือกใช้งานใน <strong>โหมดผู้เยี่ยมชม (Guest Mode)</strong> โดยไม่ต้องลงชื่อเข้าใช้ หรือเลือกเข้าสู่ระบบด้วย <strong>Google Sign-In</strong>
+    เมื่อเข้าสู่ระบบ แอปจะจัดเก็บชื่อ อีเมล และรหัสผู้ใช้ (UID) ผ่าน <strong>Firebase Authentication</strong> และ <strong>Cloud Firestore</strong>
+    เพื่อใช้ซิงค์รายการโปรด (Favorites) สรุปผลการเรียน และข้อความข้อเสนอแนะของคุณข้ามอุปกรณ์
+  </p>
+  <p class="en">
+    You may use the app in <strong>Guest Mode</strong> without signing in, or sign in optionally with <strong>Google Sign-In</strong>.
+    When signed in, your name, email address, and Firebase UID are stored in <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong>
+    to sync your favorites, study summary, and optional feedback across devices.
+  </p>
 
-  <h2>2. สิทธิ์ไมโครโฟน (RECORD_AUDIO)</h2>
-  <p>แอปจะขอสิทธิ์ไมโครโฟนเฉพาะเมื่อผู้ใช้กดปุ่มฝึกพูดเพื่อใช้งานบริการรู้จำเสียงของระบบปฏิบัติการ (Android / Google Speech Recognition) แอปไม่มีการบันทึกหรือจัดเก็บเสียงพูดของผู้ใช้</p>
+  <h2>2. ข้อมูลการเรียนที่จัดเก็บในเครื่อง (Local Storage)</h2>
+  <p>
+    ความคืบหน้าการเรียน คลังคำศัพท์ที่บันทึก การทบทวนแบบ SRS ประวัติการรับชม และค่าตั้งค่าต่าง ๆ ถูกจัดเก็บไว้ในเครื่องของคุณ (Local Storage)
+    คุณสามารถส่งออกไฟล์สำรองข้อมูลหรือล้างข้อมูลในเครื่องได้ทุกเมื่อจากหน้าตั้งค่าหรือการตั้งค่าแอปของ Android
+  </p>
+  <p class="en">
+    Your learning progress, saved vocabulary, SRS review state, watch history, and preferences are stored locally on your device (Local Storage).
+    You can export a backup or clear local data anytime from in-app Settings or Android app settings.
+  </p>
 
-  <h2>3. สิทธิ์การแจ้งเตือน (POST_NOTIFICATIONS)</h2>
-  <p>ใช้สำหรับตั้งเวลาแจ้งเตือนทบทวนบทเรียนภายในเครื่องตามเวลาที่ผู้ใช้เลือกเปิดใช้งาน</p>
+  <h2>3. สถิติการเรียนรู้และข้อเสนอแนะ (Firebase Analytics &amp; Firestore)</h2>
+  <p>
+    เพื่อปรับปรุงคุณภาพบทเรียนและแนะนำคลิปให้เหมาะสม แอปอาจเก็บข้อมูลสถิติการเรียนรู้ผ่าน <strong>Firebase Analytics</strong> และ <strong>Cloud Firestore</strong> ได้แก่:
+  </p>
+  <ul>
+    <li>การรับชมคลิปและการดูจบคลิป (Clip views &amp; completion)</li>
+    <li>การเลือก &quot;ถูกใจ (Favorite)&quot; หรือ &quot;แนะนำน้อยลง (Less like this)&quot;</li>
+    <li>ความเข้าใจคำศัพท์และระดับ JLPT (Word &amp; JLPT progress understanding)</li>
+    <li>ข้อเสนอแนะ (Optional app feedback) ที่คุณส่งเข้ามาโดยสมัครใจ</li>
+  </ul>
+  <p>
+    ทั้งนี้คุณสามารถเปิดหรือปิดการเก็บสถิติการเรียนรู้ได้ตลอดเวลาในหน้า <strong>ตั้งค่า (Settings)</strong> ภายในแอป
+  </p>
+  <p class="en">
+    To improve lesson quality and clip recommendations, the app collects learning analytics via <strong>Firebase Analytics</strong> and <strong>Cloud Firestore</strong>
+    (clip views/completion, Favorite/Less-like-this choices, word/JLPT progress understanding, and optional app feedback).
+    You can toggle analytics collection anytime in Settings.
+  </p>
 
-  <h2>4. เนื้อหาวิดีโอจาก YouTube</h2>
-  <p>แอปเล่นวิดีโอผ่าน YouTube Embedded Player อย่างเป็นทางการ ซึ่งอยู่ภายใต้นโยบายความเป็นส่วนตัวของ Google (https://policies.google.com/privacy) และข้อกำหนดการให้บริการของ YouTube</p>
+  <h2>4. สิทธิ์ไมโครโฟน (RECORD_AUDIO)</h2>
+  <p>
+    แอปจะขอสิทธิ์ไมโครโฟนเฉพาะเมื่อคุณกดปุ่มฝึกพูดหรือปุ่มไมโครโฟนด้วยตนเอง เพื่อส่งเสียงพูดไปยังบริการรู้จำเสียงของระบบปฏิบัติการ
+    (Android / Google Speech Recognition / Web Speech API) แปลงเป็นข้อความภาษาญี่ปุ่น แอปไม่บันทึกหรืออัปโหลดไฟล์เสียงของคุณไปยังเซิร์ฟเวอร์ของผู้พัฒนา
+  </p>
+  <p class="en">
+    Microphone permission (<code>RECORD_AUDIO</code>) is requested only when you tap the speaking practice / microphone button,
+    sending speech to the OS speech recognition service (Google Speech Recognition / Web Speech API). The app does not record or upload your audio to developer servers.
+  </p>
 
-  <h2>5. ฟีเจอร์เสริมคุยกับ AI (Bring Your Own Key)</h2>
-  <p>หากผู้ใช้เลือกกรอก API Key ส่วนตัวเพื่อใช้งานโหมดคุยกับ AI ข้อความในบทสนทนาจะถูกส่งตรงจากอุปกรณ์ของผู้ใช้ไปยังผู้ให้บริการ AI ที่ผู้ใช้ระบุเท่านั้น</p>
+  <h2>5. สิทธิ์การแจ้งเตือน (POST_NOTIFICATIONS)</h2>
+  <p>
+    ใช้สำหรับตั้งเวลาแจ้งเตือนทบทวนคำศัพท์รายวันภายในเครื่อง (Local Notifications) เฉพาะเมื่อคุณเปิดใช้งานในหน้าตั้งค่าเท่านั้น
+  </p>
+  <p class="en">
+    Used solely for local daily study reminder notifications when explicitly enabled by you in Settings.
+  </p>
 
-  <h2>6. ติดต่อผู้พัฒนา</h2>
-  <p>หากมีคำถามเกี่ยวกับความเป็นส่วนตัว สามารถติดต่อผ่าน Repository: <a href="https://github.com/MosStep/umami-japanese">https://github.com/MosStep/umami-japanese</a></p>
+  <h2>6. เนื้อหาวิดีโอจาก YouTube</h2>
+  <p>
+    แอปเล่นวิดีโอผ่าน <strong>YouTube Embedded Player</strong> อย่างเป็นทางการ ซึ่งอยู่ภายใต้นโยบายความเป็นส่วนตัวของ Google
+    (<a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a>) และข้อกำหนดการให้บริการของ YouTube
+  </p>
+  <p class="en">
+    Videos are played via the official <strong>YouTube Embedded Player</strong> and are subject to Google's Privacy Policy and YouTube's Terms of Service.
+  </p>
+
+  <h2>7. ฟีเจอร์เสริมคุยกับ AI (Optional BYOK — Bring Your Own Key)</h2>
+  <p>
+    ฟีเจอร์คุยกับ AI เป็นตัวเลือกเสริมสำหรับผู้ใช้ที่กรอก API Key ส่วนตัวด้วยตนเอง ข้อความสนทนาจะถูกส่งตรงจากอุปกรณ์ของคุณไปยังผู้ให้บริการ AI ที่คุณเลือกใช้เท่านั้น
+    หากเลือกโหมด Local Offline จะไม่มีการส่งข้อมูลออกนอกเครื่อง
+  </p>
+  <p class="en">
+    The AI Chat feature is optional and uses your own API key (BYOK). Chat messages are sent directly from your device to the AI provider you select.
+    In Local Offline mode, no data leaves your device.
+  </p>
+
+  <h2>8. สิทธิ์ในการลบบัญชีและข้อมูลทั้งหมด (Account &amp; Data Deletion)</h2>
+  <p>
+    คุณมีสิทธิ์ขอลบบัญชีผู้ใช้และข้อมูลทั้งหมดที่ซิงค์ไว้บนเซิร์ฟเวอร์ได้ตลอดเวลา ผ่านเมนู
+    <strong>ตั้งค่า &gt; &quot;ลบบัญชีและข้อมูลทั้งหมด&quot;</strong> ภายในแอป หรือดำเนินการผ่านหน้าเว็บ
+    <a href="https://mosstep.github.io/umami-japanese-privacy/delete-account.html">https://mosstep.github.io/umami-japanese-privacy/delete-account.html</a>
+  </p>
+  <p class="en">
+    You have the right to delete your account and associated cloud data anytime via in-app
+    <strong>Settings &gt; &quot;ลบบัญชีและข้อมูลทั้งหมด&quot;</strong> or via
+    <a href="delete-account.html">delete-account.html</a>.
+  </p>
+
+  <h2>9. ติดต่อผู้พัฒนา (Contact)</h2>
+  <p>
+    หากมีคำถามเกี่ยวกับความเป็นส่วนตัวหรือการจัดการข้อมูล สามารถติดต่อผ่าน Repository:
+    <a href="https://github.com/MosStep/umami-japanese" rel="noopener noreferrer">https://github.com/MosStep/umami-japanese</a>
+  </p>
 </body>
 </html>

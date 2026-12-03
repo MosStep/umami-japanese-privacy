@@ -26,7 +26,7 @@
   </nav>
 
   <h1>นโยบายความเป็นส่วนตัว (Privacy Policy) — うまみ (Umami Japanese)</h1>
-  <p class="meta">อัปเดตล่าสุด / Last updated: 2026-12-02</p>
+  <p class="meta">อัปเดตล่าสุด / Last updated: 2026-12-03</p>
 
   <div class="card">
     <p>
@@ -40,13 +40,13 @@
   <h2>1. การเข้าสู่ระบบด้วย Google (Google Sign-In) และโหมดผู้เยี่ยมชม (Guest Mode)</h2>
   <p>
     คุณสามารถเลือกใช้งานใน <strong>โหมดผู้เยี่ยมชม (Guest Mode)</strong> โดยไม่ต้องลงชื่อเข้าใช้ หรือเลือกเข้าสู่ระบบด้วย <strong>Google Sign-In</strong>
-    เมื่อเข้าสู่ระบบ แอปจะจัดเก็บชื่อ อีเมล และรหัสผู้ใช้ (UID) ผ่าน <strong>Firebase Authentication</strong> และ <strong>Cloud Firestore</strong>
-    เพื่อใช้ซิงค์รายการโปรด (Favorites) สรุปผลการเรียน และข้อความข้อเสนอแนะของคุณข้ามอุปกรณ์
+    เมื่อเข้าสู่ระบบ แอปจะจัดเก็บชื่อ อีเมล และรหัสผู้ใช้ (UID) ผ่าน <strong>Firebase Authentication</strong> และ <strong>Cloud Firestore</strong> (<code>users/{uid}</code>)
+    เพื่อใช้ซิงค์รายการโปรด (Favorites) สรุปผลการเรียน แต้มสะสมและของตกแต่งโปรไฟล์ รวมถึงข้อความข้อเสนอแนะของคุณข้ามอุปกรณ์
   </p>
   <p class="en">
     You may use the app in <strong>Guest Mode</strong> without signing in, or sign in optionally with <strong>Google Sign-In</strong>.
-    When signed in, your name, email address, and Firebase UID are stored in <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong>
-    to sync your favorites, study summary, and optional feedback across devices.
+    When signed in, your name, email address, and Firebase UID are stored in <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong> (<code>users/{uid}</code>)
+    to sync your favorites, study summary, token balance and profile customizations, and optional feedback across devices.
   </p>
 
   <h2>2. ข้อมูลการเรียนที่จัดเก็บในเครื่อง (Local Storage)</h2>
